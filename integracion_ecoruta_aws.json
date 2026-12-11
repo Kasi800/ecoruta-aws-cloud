@@ -1,0 +1,122 @@
+{
+    "proyecto": "EcoRuta Campus - Informe Integrado AWS (DynamoDB + RDS)",
+    "fecha_generacion_utc": "2026-12-11T03:03:42.399418+00:00",
+    "criterios_filtrado_aplicados": {
+        "dynamodb_rutas": "estado == 'Completada' AND co2_ahorrado_kg >= 2.0",
+        "dynamodb_iot": "consumo_kwh > 10.0",
+        "rds_mysql_usuarios": "activo == TRUE AND ecopuntos_saldo >= 400"
+    },
+    "resumen_ejecutivo": {
+        "usuarios_destacados_integrados": 4,
+        "rutas_sostenibles_analizadas": 4,
+        "alertas_energeticas_detectadas": 2
+    },
+    "usuarios_y_movilidad_integrada": [
+        {
+            "id_usuario": 1,
+            "datos_academicos_rds": {
+                "nombre": "Laura Gómez",
+                "rol": "Alumno",
+                "email": "laura.gomez@instituto.edu",
+                "departamento": "Informática y Comunicaciones",
+                "edificio": "Edificio A",
+                "ecopuntos_saldo": 450
+            },
+            "actividad_movilidad_dynamodb": {
+                "total_rutas_sostenibles_filtradas": 1,
+                "co2_total_ahorrado_kg": 2.8,
+                "detalle_rutas": [
+                    {
+                        "id_ruta": "R101",
+                        "barrio_origen": "Nervion",
+                        "modo_transporte": "Bicicleta",
+                        "co2_ahorrado_kg": 2.8
+                    }
+                ]
+            }
+        },
+        {
+            "id_usuario": 2,
+            "datos_academicos_rds": {
+                "nombre": "Carlos Ruiz",
+                "rol": "Docente",
+                "email": "carlos.ruiz@instituto.edu",
+                "departamento": "Ciencias Experimentales",
+                "edificio": "Edificio B",
+                "ecopuntos_saldo": 720
+            },
+            "actividad_movilidad_dynamodb": {
+                "total_rutas_sostenibles_filtradas": 1,
+                "co2_total_ahorrado_kg": 4.5,
+                "detalle_rutas": [
+                    {
+                        "id_ruta": "R102",
+                        "barrio_origen": "Triana",
+                        "modo_transporte": "Carpooling",
+                        "co2_ahorrado_kg": 4.5
+                    }
+                ]
+            }
+        },
+        {
+            "id_usuario": 4,
+            "datos_academicos_rds": {
+                "nombre": "Javier López",
+                "rol": "Vecino Colaborador",
+                "email": "javier.lopez@barrio.org",
+                "departamento": "Tecnología Industrial",
+                "edificio": "Taller Norte",
+                "ecopuntos_saldo": 540
+            },
+            "actividad_movilidad_dynamodb": {
+                "total_rutas_sostenibles_filtradas": 1,
+                "co2_total_ahorrado_kg": 3.1,
+                "detalle_rutas": [
+                    {
+                        "id_ruta": "R104",
+                        "barrio_origen": "Nervion",
+                        "modo_transporte": "Bicicleta",
+                        "co2_ahorrado_kg": 3.1
+                    }
+                ]
+            }
+        },
+        {
+            "id_usuario": 5,
+            "datos_academicos_rds": {
+                "nombre": "Sofía Torres",
+                "rol": "Docente",
+                "email": "sofia.torres@instituto.edu",
+                "departamento": "Ciencias Experimentales",
+                "edificio": "Edificio B",
+                "ecopuntos_saldo": 890
+            },
+            "actividad_movilidad_dynamodb": {
+                "total_rutas_sostenibles_filtradas": 1,
+                "co2_total_ahorrado_kg": 5.2,
+                "detalle_rutas": [
+                    {
+                        "id_ruta": "R105",
+                        "barrio_origen": "Triana",
+                        "modo_transporte": "Carpooling",
+                        "co2_ahorrado_kg": 5.2
+                    }
+                ]
+            }
+        }
+    ],
+    "alertas_energeticas_aulas_dynamodb": [
+        {
+            "codigo_aula": "AULA-A1",
+            "consumo_kwh": 11.9,
+            "ocupacion": 2.0,
+            "timestamp_lectura": "2026-05-10T08:30:00"
+        },
+        {
+            "ocupacion": 0.0,
+            "consumo_kwh": 14.2,
+            "codigo_aula": "AULA-C3",
+            "timestamp_lectura": "2026-05-10T11:00:00"
+        }
+    ]
+}
